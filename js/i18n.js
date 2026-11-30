@@ -251,6 +251,9 @@ const translations = {
     member5Name: "Diego Herrera",
     member5Role: "Product Design & UX",
     member5Bio: "Designs interfaces that reduce cognitive load and support fast decisions in low-connectivity environments.",
+    teamVideoTitle: "About the team",
+    teamVideoDesc: "Meet the people behind VitalTrek and how we work together.",
+    teamVideoIframeTitle: "About the team — NexaTech video",
 
     /* ── Testimonials ── */
     testimonialsEyebrow: "WHAT OPERATORS SAY",
@@ -676,6 +679,9 @@ const translations = {
     member5Name: "Diego Herrera",
     member5Role: "Diseño de Producto y UX",
     member5Bio: "Diseña interfaces que reducen la carga cognitiva y facilitan decisiones rápidas en entornos de baja conectividad.",
+    teamVideoTitle: "Sobre el equipo",
+    teamVideoDesc: "Conoce a las personas detrás de VitalTrek y cómo trabajamos juntos.",
+    teamVideoIframeTitle: "Video sobre el equipo NexaTech",
 
     /* ── Testimonials ── */
     testimonialsEyebrow: "QUÉ DICEN LOS OPERADORES",
@@ -914,7 +920,15 @@ function setLanguage(lang) {
     }
   });
 
-  /* Update [data-i18n-alt] */
+  /* Update [data-i18n-title] */
+  document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-title");
+    if (t[key] !== undefined) {
+      el.setAttribute("title", t[key]);
+    }
+  });
+
+    /* Update [data-i18n-alt] */
   document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
     const key = el.getAttribute("data-i18n-alt");
     if (t[key] !== undefined) {

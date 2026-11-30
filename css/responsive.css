@@ -168,6 +168,19 @@
     gap: var(--space-4);
   }
 
+  /* Odd last member spans the row instead of sitting alone */
+  .team-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .team-video {
+    margin-top: var(--space-12);
+  }
+
+  .team-video-title {
+    font-size: 1.375rem;
+  }
+
   /* Testimonials: 1 col */
   .testimonials-grid {
     grid-template-columns: 1fr;
